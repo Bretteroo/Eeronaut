@@ -8,7 +8,7 @@
 
 annotated-doc==0.0.7
     # via fastapi
-annotated-types==0.8.0
+annotated-types==0.9.0
     # via pydantic
 anyio==4.16.0
     # via
@@ -26,7 +26,7 @@ click==8.5.1
     # via uvicorn
 cryptography==51.0.1
     # via eeronaut (pyproject.toml)
-fastapi==0.168.5
+fastapi==0.170.2
     # via eeronaut (pyproject.toml)
 grpcio==1.86.1
     # via eeronaut (pyproject.toml)
